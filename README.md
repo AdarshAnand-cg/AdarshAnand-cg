@@ -66,8 +66,8 @@ I believe in continuous learning, practical implementation, and improving throug
 ### ⚡ GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AdarshAnand-cg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdarshAnand-cg&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AdarshAnand-cg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AdarshAnand-cg&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ### 🔥 Contribution Streak
@@ -79,10 +79,8 @@ I believe in continuous learning, practical implementation, and improving throug
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdarshAnand-cg&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://YOUR-PROJECT-NAME.vercel.app/graph?username=AdarshAnand-cg&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
-
-
 
 
 ## 🐍 Contribution Snake
