@@ -79,7 +79,10 @@ I believe in continuous learning, practical implementation, and improving throug
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://YOUR-PROJECT-NAME.vercel.app/graph?username=AdarshAnand-cg&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img alt="Contribution activity" src="./profile/snake-light.svg" width="100%" />
+  </picture>
 </p>
 
 
