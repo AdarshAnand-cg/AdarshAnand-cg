@@ -76,7 +76,7 @@ I believe in continuous learning, practical implementation, and improving throug
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdarshAnand-cg&theme=tokyonight&hide_border=true" width="80%" />
 </p>
 
-### 📈 Contribution Activity
+### 📈 Contribution Snake
 
 <p align="center">
   <picture>
@@ -86,13 +86,12 @@ I believe in continuous learning, practical implementation, and improving throug
 </p>
 
 
-## 🐍 Contribution Snake
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/AdarshAnand-cg/AdarshAnand-cg/output/github-snake.svg" width="100%" alt="Animated GitHub Contribution Snake" />
 </p>
 
----
+--- -->
 
 ## ⚡ My Coding Philosophy
 
